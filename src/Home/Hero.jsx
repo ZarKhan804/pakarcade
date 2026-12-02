@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 
 const Hero = () => {
   const downloadUrl =
-    "https://www.pakarcadeapp.com?code=GQE6ULRWFWG&t=1795990939";
+    "https://www.pakarcadeapp.com?code=MJ0D28WXAMD&t=1789636252";
 
   const gameImage =
     "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ81bd3xJBJMCY8dT2h84RkFp4gg_0PhCIf70lX_R2dJA&s=10";
